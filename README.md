@@ -14,19 +14,23 @@ Este repositório é uma vitrine. O código do Seleto fica em um repositório pr
 
 Um vídeo curto em motion, com recortes de quatro telas: a busca por proximidade, o score, o mapa de postos e o aviso de vencimento. Ele mostra só uma parte do sistema. As telas usam dados inventados e o fundo do mapa é neutro.
 
-### Mais quatro recortes
+## O Seleto em uso
 
-Cada vídeo abaixo mostra um pedaço pequeno do sistema, também em motion. Nenhum deles percorre o painel inteiro.
+Cinco gravações de tela, cada uma com uma tarefa de quem usa o sistema: o cursor se move, as teclas são digitadas e a tela responde. Nenhuma percorre o painel inteiro.
 
-<a href="docs/videos/inscricao-do-candidato.mp4"><img src="docs/videos/miniaturas/02.jpg" alt="Miniatura do vídeo da inscrição do candidato" width="420"></a>
-<a href="docs/videos/resumo-e-filtros.mp4"><img src="docs/videos/miniaturas/03.jpg" alt="Miniatura do vídeo do resumo do painel e do filtro de CNV" width="420"></a>
-<a href="docs/videos/mapa-de-postos.mp4"><img src="docs/videos/miniaturas/04.jpg" alt="Miniatura do vídeo do mapa de postos" width="420"></a>
-<a href="docs/videos/equipe-e-personalizacao.mp4"><img src="docs/videos/miniaturas/05.jpg" alt="Miniatura do vídeo da equipe e da personalização da página" width="420"></a>
+<a href="docs/videos/uso-inscricao-do-candidato.mp4"><img src="docs/videos/miniaturas/02.jpg" alt="Miniatura da gravação da inscrição do candidato" width="420"></a>
+<a href="docs/videos/uso-busca-por-proximidade-e-score.mp4"><img src="docs/videos/miniaturas/03.jpg" alt="Miniatura da gravação da busca por proximidade e do score" width="420"></a>
+<a href="docs/videos/uso-mapa-de-postos.mp4"><img src="docs/videos/miniaturas/04.jpg" alt="Miniatura da gravação do mapa de postos" width="420"></a>
+<a href="docs/videos/uso-resumo-e-filtro-de-cnv.mp4"><img src="docs/videos/miniaturas/05.jpg" alt="Miniatura da gravação do resumo e do filtro de CNV" width="420"></a>
+<a href="docs/videos/uso-personalizacao-da-pagina.mp4"><img src="docs/videos/miniaturas/06.jpg" alt="Miniatura da gravação da personalização da página" width="420"></a>
 
-- [Inscrição do candidato](docs/videos/inscricao-do-candidato.mp4), 12 segundos: o formulário sem senha e a página de uma vaga com os locais de trabalho.
-- [Resumo e filtros](docs/videos/resumo-e-filtros.mp4), 16 segundos: o funil de candidatos, a situação dos documentos e o filtro pelos meses que faltam para a CNV vencer.
-- [Mapa de postos](docs/videos/mapa-de-postos.mp4), 12 segundos: a lista de cidades com a situação dos postos e a janela de um posto com os vigilantes e os botões de renovar.
-- [Equipe e personalização](docs/videos/equipe-e-personalizacao.mp4), 12 segundos: o registro de atividade da equipe e a personalização de cores da página de inscrição, com a prévia do que o candidato vê.
+- [Inscrição do candidato](docs/videos/uso-inscricao-do-candidato.mp4), 23 segundos: a pessoa abre a página da empresa, lê os detalhes de uma vaga, preenche nome, CPF, e-mail e CEP, vê o endereço aparecer sozinho e informa a CNV com a data de vencimento.
+- [Busca por proximidade e score](docs/videos/uso-busca-por-proximidade-e-score.mp4), 15 segundos: o recrutador digita um CEP, a lista passa a mostrar a distância até o posto e ele abre a conta do score de um candidato.
+- [Mapa de postos](docs/videos/uso-mapa-de-postos.mp4), 12 segundos: o recrutador filtra os postos a renovar, abre um deles, vê quem trabalha ali e pede os candidatos para repor. A lista abre já filtrada e ordenada pela distância até o posto.
+- [Resumo e filtro de CNV](docs/videos/uso-resumo-e-filtro-de-cnv.mp4), 23 segundos: a Visão geral com inscrições por mês, funil e situação dos documentos, e depois o filtro que mostra só as CNVs válidas que vencem entre 6 e 12 meses.
+- [Personalização da página](docs/videos/uso-personalizacao-da-pagina.mp4), 14 segundos: o recrutador troca a cor da marca e a prévia da página do candidato muda na hora.
+
+A instalação de teste não alcança os serviços externos de CEP e de mapa, então nas gravações a consulta de CEP responde com valores fixos e o fundo do mapa é neutro.
 
 ## O problema
 
@@ -168,7 +172,7 @@ O desenvolvimento usou o Claude Code e o GitHub, com uma etapa de revisão de c�
 
 ## Sobre as imagens
 
-Todas as telas vêm de uma instalação local do sistema com dados de demonstração: uma empresa fictícia, candidatos gerados por um script, CPFs inventados e e-mails de exemplo. Parte das imagens foi tirada para o manual de uso do projeto com essa mesma base de teste. Nenhuma tela vem do ambiente em produção, e nenhum dado real aparece aqui. Os vídeos usam recortes dessas mesmas telas.
+Todas as telas vêm de uma instalação local do sistema com dados de demonstração: uma empresa fictícia, candidatos gerados por um script, CPFs inventados e e-mails de exemplo. Parte das imagens foi tirada para o manual de uso do projeto com essa mesma base de teste. Nenhuma tela vem do ambiente em produção, e nenhum dado real aparece aqui. O vídeo em motion usa recortes dessas mesmas telas, e as gravações de tela vêm da mesma instalação de teste.
 
 ## Créditos
 
