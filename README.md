@@ -4,7 +4,7 @@ Seleto é uma plataforma de recrutamento para empresas de segurança privada. A 
 
 O sistema está no ar e foi desenvolvido a partir de julho de 2026.
 
-Este repositório é uma vitrine. O código do Seleto fica em um repositório privado, que pertence ao [enricocbarbosa](https://github.com/enricocbarbosa), com quem construí o sistema. Aqui estão a descrição do produto, as telas, as decisões técnicas e a lista das partes em que eu trabalhei. Todas as imagens usam dados inventados, e a empresa que aparece nelas, "Alfa Segurança", não existe.
+Este repositório é uma vitrine. O código do Seleto fica em um repositório privado, que pertence a mim e ao [enricocbarbosa](https://github.com/enricocbarbosa), com quem construí o sistema. Aqui estão a descrição do produto, as telas, as decisões técnicas e a lista das partes em que eu trabalhei. Todas as imagens usam dados inventados, e a empresa que aparece nelas, "Alfa Segurança", não existe.
 
 ![Visão geral do painel](docs/imagens/visao-geral.png)
 
