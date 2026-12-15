@@ -1,5 +1,7 @@
 # Seleto
 
+Conheça o Seleto no nosso site de divulgação: [www.seleto.app](https://www.seleto.app/)
+
 Um vigilante com a CNV (Carteira Nacional de Vigilante) vencida não pode assumir um posto. Se a empresa só percebe isso no dia em que o contrato de alguém termina, sobra um posto vazio e pouco tempo para achar outra pessoa. O Seleto existe para que esse dia não chegue de surpresa.
 
 <a href="docs/videos/seleto-em-28-segundos.mp4"><img src="docs/videos/miniaturas/01.jpg" alt="Miniatura do vídeo curto do Seleto: o mapa de postos com os estados coberto, a renovar e desfalcado e o alerta de reposição" width="640"></a>
@@ -11,8 +13,6 @@ Seleto é uma plataforma de recrutamento para empresas de segurança privada. A 
 - Qual documento de quem está na fila vence primeiro?
 - Quem mora perto de um posto que está prestes a ficar sem ninguém? (Um posto é o local onde a empresa mantém vigilantes, como a portaria de um condomínio.)
 - Entre dois candidatos parecidos, por que um aparece na frente do outro?
-
-O sistema tem bem mais do que cabe aqui. Quem quiser ver o resto funcionando pode falar comigo.
 
 ## Em uso
 
