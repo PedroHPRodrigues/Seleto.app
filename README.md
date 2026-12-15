@@ -16,21 +16,17 @@ Um vídeo curto em motion, com recortes de quatro telas: a busca por proximidade
 
 ## O Seleto em uso
 
-Cinco gravações de tela, cada uma com uma tarefa de quem usa o sistema: o cursor se move, as teclas são digitadas e a tela responde. Nenhuma percorre o painel inteiro.
+Três gravações de tela, cada uma com uma tarefa de quem usa o sistema: o cursor se move, a tela responde e a pessoa clica ou digita. Nenhuma percorre o painel inteiro.
 
-<a href="docs/videos/uso-inscricao-do-candidato.mp4"><img src="docs/videos/miniaturas/02.jpg" alt="Miniatura da gravação da inscrição do candidato" width="420"></a>
-<a href="docs/videos/uso-busca-por-proximidade-e-score.mp4"><img src="docs/videos/miniaturas/03.jpg" alt="Miniatura da gravação da busca por proximidade e do score" width="420"></a>
-<a href="docs/videos/uso-mapa-de-postos.mp4"><img src="docs/videos/miniaturas/04.jpg" alt="Miniatura da gravação do mapa de postos" width="420"></a>
-<a href="docs/videos/uso-resumo-e-filtro-de-cnv.mp4"><img src="docs/videos/miniaturas/05.jpg" alt="Miniatura da gravação do resumo e do filtro de CNV" width="420"></a>
-<a href="docs/videos/uso-personalizacao-da-pagina.mp4"><img src="docs/videos/miniaturas/06.jpg" alt="Miniatura da gravação da personalização da página" width="420"></a>
+<a href="docs/videos/uso-busca-por-proximidade-e-score.mp4"><img src="docs/videos/miniaturas/02.jpg" alt="Miniatura da gravação da busca por proximidade e do score" width="420"></a>
+<a href="docs/videos/uso-resumo-e-filtro-de-cnv.mp4"><img src="docs/videos/miniaturas/03.jpg" alt="Miniatura da gravação do resumo e do filtro de CNV" width="420"></a>
+<a href="docs/videos/uso-personalizacao-da-pagina.mp4"><img src="docs/videos/miniaturas/04.jpg" alt="Miniatura da gravação da personalização da página" width="420"></a>
 
-- [Inscrição do candidato](docs/videos/uso-inscricao-do-candidato.mp4), 23 segundos: a pessoa abre a página da empresa, lê os detalhes de uma vaga, preenche nome, CPF, e-mail e CEP, vê o endereço aparecer sozinho e informa a CNV com a data de vencimento.
 - [Busca por proximidade e score](docs/videos/uso-busca-por-proximidade-e-score.mp4), 15 segundos: o recrutador digita um CEP, a lista passa a mostrar a distância até o posto e ele abre a conta do score de um candidato.
-- [Mapa de postos](docs/videos/uso-mapa-de-postos.mp4), 12 segundos: o recrutador filtra os postos a renovar, abre um deles, vê quem trabalha ali e pede os candidatos para repor. A lista abre já filtrada e ordenada pela distância até o posto.
 - [Resumo e filtro de CNV](docs/videos/uso-resumo-e-filtro-de-cnv.mp4), 23 segundos: a Visão geral com inscrições por mês, funil e situação dos documentos, e depois o filtro que mostra só as CNVs válidas que vencem entre 6 e 12 meses.
 - [Personalização da página](docs/videos/uso-personalizacao-da-pagina.mp4), 14 segundos: o recrutador troca a cor da marca e a prévia da página do candidato muda na hora.
 
-A instalação de teste não alcança os serviços externos de CEP e de mapa, então nas gravações a consulta de CEP responde com valores fixos e o fundo do mapa é neutro.
+A instalação de teste não alcança o serviço externo de CEP, então na gravação da busca a consulta de CEP responde com um valor fixo.
 
 ## O problema
 
