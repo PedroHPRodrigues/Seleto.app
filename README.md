@@ -8,6 +8,12 @@ Este repositório é uma vitrine. O código do Seleto fica em um repositório pr
 
 ![Visão geral do painel](docs/imagens/visao-geral.png)
 
+## O Seleto em 28 segundos
+
+<a href="docs/videos/seleto-em-28-segundos.mp4"><img src="docs/videos/miniaturas/01.jpg" alt="Miniatura do vídeo curto do Seleto: o mapa de postos com os estados coberto, a renovar e desfalcado e o alerta de reposição" width="640"></a>
+
+Um vídeo curto em motion, com recortes de quatro telas: a busca por proximidade, o score, o mapa de postos e o aviso de vencimento. Ele mostra só uma parte do sistema. As telas usam dados inventados e o fundo do mapa é neutro.
+
 ## O problema
 
 Um vigilante só pode assumir um posto com os documentos em dia. Os dois principais são a CNV (Carteira Nacional de Vigilante) e a reciclagem, um curso de atualização que o vigilante repete de tempos em tempos e que também tem prazo de validade. Há ainda o aperfeiçoamento em segurança de eventos, para quem trabalha nesse tipo de posto.
@@ -148,7 +154,7 @@ O desenvolvimento usou o Claude Code e o GitHub, com uma etapa de revisão de c�
 
 ## Sobre as imagens
 
-Todas as telas vêm de uma instalação local do sistema com dados de demonstração: uma empresa fictícia, candidatos gerados por um script, CPFs inventados e e-mails de exemplo. Parte das imagens foi tirada para o manual de uso do projeto com essa mesma base de teste. Nenhuma tela vem do ambiente em produção, e nenhum dado real aparece aqui.
+Todas as telas vêm de uma instalação local do sistema com dados de demonstração: uma empresa fictícia, candidatos gerados por um script, CPFs inventados e e-mails de exemplo. Parte das imagens foi tirada para o manual de uso do projeto com essa mesma base de teste. Nenhuma tela vem do ambiente em produção, e nenhum dado real aparece aqui. O vídeo usa recortes dessas mesmas telas.
 
 ## Créditos
 
