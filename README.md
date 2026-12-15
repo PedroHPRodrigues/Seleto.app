@@ -14,6 +14,20 @@ Este repositório é uma vitrine. O código do Seleto fica em um repositório pr
 
 Um vídeo curto em motion, com recortes de quatro telas: a busca por proximidade, o score, o mapa de postos e o aviso de vencimento. Ele mostra só uma parte do sistema. As telas usam dados inventados e o fundo do mapa é neutro.
 
+### Mais quatro recortes
+
+Cada vídeo abaixo mostra um pedaço pequeno do sistema, também em motion. Nenhum deles percorre o painel inteiro.
+
+<a href="docs/videos/inscricao-do-candidato.mp4"><img src="docs/videos/miniaturas/02.jpg" alt="Miniatura do vídeo da inscrição do candidato" width="420"></a>
+<a href="docs/videos/resumo-e-filtros.mp4"><img src="docs/videos/miniaturas/03.jpg" alt="Miniatura do vídeo do resumo do painel e do filtro de CNV" width="420"></a>
+<a href="docs/videos/mapa-de-postos.mp4"><img src="docs/videos/miniaturas/04.jpg" alt="Miniatura do vídeo do mapa de postos" width="420"></a>
+<a href="docs/videos/equipe-e-personalizacao.mp4"><img src="docs/videos/miniaturas/05.jpg" alt="Miniatura do vídeo da equipe e da personalização da página" width="420"></a>
+
+- [Inscrição do candidato](docs/videos/inscricao-do-candidato.mp4), 12 segundos: o formulário sem senha e a página de uma vaga com os locais de trabalho.
+- [Resumo e filtros](docs/videos/resumo-e-filtros.mp4), 16 segundos: o funil de candidatos, a situação dos documentos e o filtro pelos meses que faltam para a CNV vencer.
+- [Mapa de postos](docs/videos/mapa-de-postos.mp4), 12 segundos: a lista de cidades com a situação dos postos e a janela de um posto com os vigilantes e os botões de renovar.
+- [Equipe e personalização](docs/videos/equipe-e-personalizacao.mp4), 12 segundos: o registro de atividade da equipe e a personalização de cores da página de inscrição, com a prévia do que o candidato vê.
+
 ## O problema
 
 Um vigilante só pode assumir um posto com os documentos em dia. Os dois principais são a CNV (Carteira Nacional de Vigilante) e a reciclagem, um curso de atualização que o vigilante repete de tempos em tempos e que também tem prazo de validade. Há ainda o aperfeiçoamento em segurança de eventos, para quem trabalha nesse tipo de posto.
@@ -154,7 +168,7 @@ O desenvolvimento usou o Claude Code e o GitHub, com uma etapa de revisão de c�
 
 ## Sobre as imagens
 
-Todas as telas vêm de uma instalação local do sistema com dados de demonstração: uma empresa fictícia, candidatos gerados por um script, CPFs inventados e e-mails de exemplo. Parte das imagens foi tirada para o manual de uso do projeto com essa mesma base de teste. Nenhuma tela vem do ambiente em produção, e nenhum dado real aparece aqui. O vídeo usa recortes dessas mesmas telas.
+Todas as telas vêm de uma instalação local do sistema com dados de demonstração: uma empresa fictícia, candidatos gerados por um script, CPFs inventados e e-mails de exemplo. Parte das imagens foi tirada para o manual de uso do projeto com essa mesma base de teste. Nenhuma tela vem do ambiente em produção, e nenhum dado real aparece aqui. Os vídeos usam recortes dessas mesmas telas.
 
 ## Créditos
 
